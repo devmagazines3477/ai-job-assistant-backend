@@ -1,0 +1,12 @@
+{
+  "name": "ai-job-assistant-backend",
+  "version": "1.0.0",
+  "description": "Vercel serverless backend for AI Job Assistant Pro Chrome extension. Handles Grok API calls and Supabase-based anonymous usage tracking.",
+  "main": "index.js",
+  "scripts": {
+    "dev": "vercel dev"
+  },
+  "dependencies": {
+    "@supabase/supabase-js": "^2.45.0"
+  }
+}
